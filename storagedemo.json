@@ -5,7 +5,7 @@
     {
       "type": "Microsoft.Storage/storageAccounts",
       "apiVersion": "2021-09-01",
-      "name": "abhay1234",
+      "name": "abhay12345",
       "location": "westus",
       "sku": {
         "name": "Standard_LRS"
